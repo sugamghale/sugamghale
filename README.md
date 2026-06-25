@@ -1,5 +1,5 @@
 # Hi 👋, I'm Sugam Ghale
-### SCM Tech Club President | AWS Cloud Club Captain
+### SCM Tech Club President | AWS Student Builder Group Leader
 [![Twitter Follow](https://img.shields.io/twitter/follow/sugamghaley?logo=x)](https://twitter.com/sugamghaley)
 ---
 
